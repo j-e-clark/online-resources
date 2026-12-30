@@ -791,6 +791,7 @@
 
 | Website                                                                 | Description                                                                                                                                                                            |
 | ----------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Altworthy](https://altworthy.com/)                                     | Compare alternatives to Big Tech apps and check who owns the software your business uses.                                                                                              |
 | [Atlassian - Confluence](https://www.atlassian.com/software/confluence) | Confluence is your remote-friendly team workspace where knowledge and collaboration meet.                                                                                              |
 | [Doodly](https://www.doodly.com)                                        | Doodly Is The First And Only Whiteboard Animation Software To Allow Anyone, Regardless Of Technical Or Design Skills To Create Professional, Realistic Whiteboard Videos In Minutes... |
 | [FreeAgent](https://www.freeagent.com)                                  | Award-winning accounting software for small businesses.                                                                                                                                |
